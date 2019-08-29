@@ -8,9 +8,8 @@ Use arrays to store the Roman digit representations, separated by thousands, hun
 
 C++ code:
 
-`
-{
-class Solution {
+
+`class Solution {
 public:
     std::string intToRoman(int num) {
         
@@ -29,9 +28,8 @@ public:
         return returnValue;
         
     }
-};
-}
-`
+};`
+
 
 ### Edge cases: This problem is pretty straightforward and there are not really any interesting edge cases.  You could check for invalid input by making sure the number is positive and within the bounds.
 
