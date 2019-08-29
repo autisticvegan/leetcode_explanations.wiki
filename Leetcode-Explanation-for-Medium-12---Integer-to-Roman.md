@@ -7,6 +7,7 @@ Algorithm:
 Use arrays to store the Roman digit representations, separated by thousands, hundreds, tens, and ones.  For a number, step down through each array, using modulo to find the Roman numerals you want.
 
 C++ code:
+
 `class Solution {`
 `public:`
     `std::string intToRoman(int num) {`
