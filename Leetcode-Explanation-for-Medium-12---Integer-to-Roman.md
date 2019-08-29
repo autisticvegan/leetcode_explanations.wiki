@@ -9,6 +9,7 @@ Use arrays to store the Roman digit representations, separated by thousands, hun
 C++ code:
 
 `
+
 class Solution {
 public:
     std::string intToRoman(int num) {
